@@ -5,89 +5,63 @@
 <h1 align="center">Futbol Kasabası: Futbolcu Ol · Football Town: Be a Pro</h1>
 
 <p align="center">
-  <b>Mahalle sahasından dünya kupalarına: kendi futbolcunu oluştur, maçta kararı sen ver, zirveye tırman.</b><br>
-  <i>From the street pitch to the world stage: create your footballer, make the big calls and climb to the top.</i>
+  <a href="https://apps.apple.com/app/id6845642155"><b>App Store</b></a> · <a href="https://umutdurna.github.io/futbol-kasabasi-site/"><b>Web sitesi</b></a> · <a href="https://umutdurna.github.io/futbol-kasabasi-site/en.html"><b>Website</b></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App_Store-Çok_yakında_·_Coming_soon-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="App Store">
-  <a href="https://umutdurna.github.io/futbol-kasabasi-site/"><img src="https://img.shields.io/badge/Web_sitesi-Website-FFD23F?style=for-the-badge&logo=googlechrome&logoColor=1B2748" alt="Web sitesi"></a>
+  <img src="img/tr_ana.webp" width="190" alt="">&nbsp;
+  <img src="img/tr_mac.webp" width="190" alt="">&nbsp;
+  <img src="img/tr_frikik.webp" width="190" alt="">&nbsp;
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/iPhone_·_iPad-iOS-111?style=flat-square&logo=apple" alt="iPhone ve iPad">
-  <img src="https://img.shields.io/badge/Ücretsiz-Free-2EA44F?style=flat-square" alt="Ücretsiz">
-  <img src="https://img.shields.io/badge/İnternetsiz-Offline-2EA44F?style=flat-square" alt="İnternetsiz">
-  <img src="https://img.shields.io/badge/Türkçe_·_English-6E40C9?style=flat-square" alt="Türkçe · English">
-</p>
+Futbol Kasabası, mahallede top peşinde koşan bir çocuğun profesyonel futbolcu olma hikâyesi. Adını, ülkeni, güçlü ayağını ve forma numaranı seçip U16 takımında santrafor olarak başlıyorsun. Gerisi sahada ne yaptığına bağlı.
 
-<p align="center">
-  <img src="img/tr_title.webp" width="190" alt="Açılış">&nbsp;
-  <img src="img/tr_match.webp" width="190" alt="Maçta karar anı">&nbsp;
-  <img src="img/tr_live.webp" width="190" alt="Canlı maç">
-</p>
+Maç kendi akışında oynanır ve pozisyon sana düştüğünde oyun senin eline geçer. Parmağını geri çekip bırakarak şut çekersin, topa nereden vurduğun falsoyu ve yüksekliği belirler. Karşı karşıya pozisyonlar, ortalar, frikikler ve penaltılar var. Her kaleci farklı oynar, maçtan önce gelen gözlemci raporu kimin nerede zayıf olduğunu anlatır. Uzaktan şutta ve frikikte bomba şutu kullanabilir, şuttan önce topu öbür ayağına alabilirsin. Zayıf ayağınla gol attıkça o ayak da gelişir.
 
----
+Bazı maçlar diğerlerinden ağır gelir. Mahallede kavga ettiğin çocuk bir gün rakip takımda karşına çıkar, seni altyapıya almayan kulüple oynarsın, eski takımına deplasmana gidersin. Attığın gol ertesi günün gazetesinde yer alır.
 
-## ⚽ Hikâye
+İyi oynadıkça kulüpler teklif yapmaya başlar. Türkiye'den Arjantin'e 12 ülkede kulüpler seni bekliyor. Pazarlık edip imza atar, yeni bir şehre taşınırsın. Mahalle liginden birinci lige dört basamak var, yanında kupalar ve milli takım.
 
-16 yaşındasın, mahalle takımında bir gençsin. Menajerin şimdilik baban, sahan toprak, hayalin büyük. Adını, mevkini ve formanı seç; antrenman yap, maçta kritik anlarda kararı ver, menajerinle sözleşme masasına otur ve **5 lig** boyunca mahalleden zirveye yüksel.
+Kazandığın parayla kirayı öder, araba ve ev alır, kendi ekibini kurarsın. Dükkânda krampon, eldiven, saç bandı ya da dövme seçip aynada denersin, aldıkların maçta da üstünde görünür. Oynadıkça 60 ile 99 arasındaki reytingin değişir. Antrenman, enerji ve sakatlıklar da kariyerin bir parçası.
 
-## ✨ Oyunda neler var?
-
-| | |
-|---|---|
-| 🧒 **Kendi futbolcun** | Adın, lakabın, uyruğun, 10 mevkiden biri ve forma numaran. Her mevkinin kendi yetenekleri var. |
-| 🎯 **Maçta sen karar ver** | Top sana gelince şut mu, pas mı, çalım mı? Kaleciyle karşı karşıyaysan sol köşe mi, sağ köşe mi? Şansını gör, zamanlamayı tuttur. |
-| 🔁 **Bir hamle ötekini açar** | Ver-kaçta top sana geri gelir, seken ortaya vole vurursun, kalecinin çeldiği top önüne düşer. Bir anda dört karara kadar kombinasyon. |
-| 🧭 **Her mevkinin anı** | Forvet karşı karşıya kalır, kanat çizgiye inip ortalar, orta saha ara pası arar, stoper kornerde kafayı vurur, bek kontrada kaleye kadar gider. |
-| 🗺️ **Özet ya da canlı** | Maçı baskı grafiği ve haritayla izle ya da canlı sahaya geç. Haritada topun yolu: paslar ok, şutlar sarı, sürüşler noktalı. |
-| 🤝 **Menajer ve transfer** | Önce baban, sonra istersen profesyonel bir menajer. Teklifler, bonservis, sözleşme pazarlığı, devre arası transferleri. |
-| 💼 **Sponsorlar** | 12 kategoride 72 hayalî marka: maçlık ya da sezonluk anlaşmalar, reklam, dizi ve film çekimleri. |
-| 📖 **100 hikâye** | Her hafta yeni bir olay: halı saha daveti, reklam teklifi, sağanakta antrenman. Seçimlerin kariyerini değiştirir. |
-| 🌍 **Dünyaya açıl** | 11 ülke, ülke kupaları, 5 kıta kupası ve milli takım. Bütün kulüp ve oyuncu adları hayalîdir. |
-
-<p align="center">
-  <img src="img/tr_hub.webp" width="190" alt="Ana ekran">&nbsp;
-  <img src="img/tr_story.webp" width="190" alt="Haftanın hikâyesi">&nbsp;
-  <img src="img/tr_manager.webp" width="190" alt="Menajer">
-</p>
+Oyun internet olmadan oynanır, hesap açman gerekmez ve kaydın telefonunda kalır. Reklam ya da uygulama içi satın alma yok. Oyundaki bütün kulüp, oyuncu ve marka adları hayalidir.
 
 <details>
-<summary><b>🇬🇧 English</b></summary>
+<summary><b>English</b></summary>
 
 <br>
 
-You are a 16-year-old kid at your neighbourhood club. Your dad is your agent for now, the pitch is dirt and the dream is big. Pick your name, position and shirt; train, make the key decisions in matches, negotiate your contracts and rise through **5 leagues** from the streets to the top.
+Football Town is the story of a kid from the neighbourhood who wants to make it as a professional footballer. Choose your name, country, stronger foot and shirt number, then start out as a striker in the U16 team. What happens next depends on what you do on the pitch.
 
-**Football Town** is a free football career game for iPhone and iPad:
+Matches play out on their own, and when a chance falls to you, the game hands you the ball. Pull back and release to shoot. Where you strike the ball decides the curl and the height. There are one on ones, crosses, free kicks and penalties to deal with. No two keepers play alike, and the scout report before each match tells you where they are weak. From long range and from free kicks you can use the power shot, and before you shoot you can switch the ball to your other foot. Score with your weak foot and it gets better too.
 
-- 🎯 **You make the call:** shoot, pass or dribble? One on one with the keeper: left corner or right corner?
-- 🔁 **One move opens the next:** one-twos, volleys from deflected crosses, rebounds. Up to four decisions in a single move.
-- 🧭 **Every position has its moment:** strikers go one on one, centre-backs head in corners, full-backs break to goal.
-- 🗺️ **Summary or live:** pressure graph and a mini map that traces the ball, or the live pitch.
-- 🤝 **Agents, transfers and 72 made-up sponsor brands.**
-- 📖 **100 stories, 11 countries, 5 continental cups and the national team.**
+Some matches mean more than others. The kid you fought with as a boy turns up in the opposing side, you face the club that turned you away from its academy, and one day you go back to your old team as the visitor. Score, and you will read about it in the next day's paper.
 
-Plays offline. No accounts. Turkish and English.
+Play well and the offers start coming in, from clubs in 12 countries, all the way from Türkiye to Argentina. Negotiate, sign and move to a new city. There are four levels between the Street League and the First Division, plus cup runs and the national team.
+
+The money you earn pays the rent, buys you a car and a home and lets you build your own team of staff. In the shop you can try on boots, gloves, headbands and tattoos in the mirror, and whatever you buy you will wear in matches. Your rating from 60 to 99 changes as you play. Training, energy and injuries are all part of the job.
+
+The game plays offline, needs no account and keeps your save on your phone. There are no ads and no in-app purchases. Every club, player and brand name in the game is fictional.
 
 <p align="center">
-  <img src="img/en_title.webp" width="190" alt="">&nbsp;
-  <img src="img/en_match.webp" width="190" alt="">&nbsp;
-  <img src="img/en_live.webp" width="190" alt="">
+  <img src="img/en_ana.webp" width="190" alt="">&nbsp;
+  <img src="img/en_mac.webp" width="190" alt="">&nbsp;
+  <img src="img/en_frikik.webp" width="190" alt="">&nbsp;
 </p>
 
 </details>
 
-## 🔗 Bağlantılar / Links
+| | Web | |
+|---|---|---|
+| Türkçe | [Türkçe](https://umutdurna.github.io/futbol-kasabasi-site/) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/gizlilik.html?tr) |
+| English | [English](https://umutdurna.github.io/futbol-kasabasi-site/en.html) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/privacy.html) |
+| Español | [Español](https://umutdurna.github.io/futbol-kasabasi-site/es.html) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/privacy-es.html) |
+| Português (Brasil) | [Português (Brasil)](https://umutdurna.github.io/futbol-kasabasi-site/pt.html) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/privacy-pt.html) |
+| Português (Portugal) | [Português (Portugal)](https://umutdurna.github.io/futbol-kasabasi-site/pt-pt.html) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/privacy-pt-pt.html) |
+| Français | [Français](https://umutdurna.github.io/futbol-kasabasi-site/fr.html) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/privacy-fr.html) |
+| Deutsch | [Deutsch](https://umutdurna.github.io/futbol-kasabasi-site/de.html) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/privacy-de.html) |
+| Italiano | [Italiano](https://umutdurna.github.io/futbol-kasabasi-site/it.html) | [Gizlilik / Privacy](https://umutdurna.github.io/futbol-kasabasi-site/privacy-it.html) |
 
-| | |
-|---|---|
-| 📱 App Store | Çok yakında · Coming soon |
-| 🌐 Web sitesi / Website | [Türkçe](https://umutdurna.github.io/futbol-kasabasi-site/) · [English](https://umutdurna.github.io/futbol-kasabasi-site/en.html) |
-| 🔒 Gizlilik / Privacy | [Türkçe](https://umutdurna.github.io/futbol-kasabasi-site/gizlilik.html) · [English](https://umutdurna.github.io/futbol-kasabasi-site/privacy.html) |
-| ✉️ İletişim / Contact | [bavulkasabasi@gmail.com](mailto:bavulkasabasi@gmail.com) |
-
----
+İletişim / Contact: [bavulkasabasi@gmail.com](mailto:bavulkasabasi@gmail.com)
 
 <p align="center"><sub>© 2026 Umut Recep Durna · Bu depo yalnızca oyunun tanıtım sitesini içerir. · This repository contains only the game's website.</sub></p>
