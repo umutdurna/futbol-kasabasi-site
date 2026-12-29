@@ -19,9 +19,13 @@ a{color:#1660C8}
 .top nav a{color:#fff;text-decoration:none;font-size:16px}
 .top nav a:hover,.top nav a[aria-current]{color:var(--sun)}
 .dil{position:relative}
-.dil summary{list-style:none;cursor:pointer;color:var(--ink);background:#fff;border-radius:12px;padding:10px 14px 8px;font-size:16px;white-space:nowrap}
+.dil summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;color:var(--ink);background:#fff;border-radius:12px;padding:0 14px;height:42px;font-size:16px;white-space:nowrap;box-shadow:0 4px 0 var(--koyu);user-select:none;-webkit-user-select:none}
+.dil summary span{padding-top:3px}
+.dil summary svg{width:14px;height:9px;flex:none;transition:transform .15s}
+.dil summary:hover{background:#E6ECF8}
 .dil summary::-webkit-details-marker{display:none}
 .dil[open] summary{background:var(--sun)}
+.dil[open] summary svg{transform:rotate(180deg)}
 .dil div{position:absolute;right:0;top:calc(100% + 8px);z-index:5;min-width:220px;background:#fff;border:3px solid var(--koyu);border-radius:14px;padding:6px;box-shadow:5px 6px 0 var(--koyu)}
 .dil div a{display:block;padding:8px 12px;border-radius:9px;color:var(--ink);text-decoration:none;font-size:16px}
 .dil div a:hover{background:var(--kagit)}
